@@ -78,14 +78,14 @@ When your page loads, you should create a handler object using `paymentezCheckou
 Change how Checkout looks and behaves using the following configuration options.
 
 ### PaymentezCheckout.modal
-| Parameter       | Required | Description                                                               |
-|-----------------|----------|---------------------------------------------------------------------------|
-| client_app_code | yes      | Client Credentials Provied by Paymentez                                   |
-| client_app_key  | yes      | Client Credentials Provied by Paymentez                                   |
-| env_mode        | yes      | `prod` for production environment OR `dev` for testing environment        |
-| locale          | no       | User's preferred language (`es`, `en`, `pt`). English will be used by default. |
-| onOpen          | no       | `function()` The callback to invoke when Checkout is opened               |
-| onClose         | no       | `function()` The callback to invoke when Checkout is closed               |
+| Parameter       | Required | Description                                                                                              |
+|-----------------|----------|----------------------------------------------------------------------------------------------------------|
+| client_app_code | yes      | Client Credentials Provied by Paymentez                                                                  |
+| client_app_key  | yes      | Client Credentials Provied by Paymentez                                                                  |
+| env_mode        | yes      | `prod` for production environment OR `dev` for testing environment                                       |
+| locale          | no       | User's preferred language (`es`, `en`, `pt`). English will be used by default.                           |
+| onOpen          | no       | `function()` The callback to invoke when Checkout is opened                                              |
+| onClose         | no       | `function()` The callback to invoke when Checkout is closed                                              |
 | onResponse      | yes      | function([responseObject](#responseObject)) The callback to invoke when the Checkout process is complete |
 
 #### responseObject
