@@ -112,7 +112,7 @@ Change how Checkout looks and behaves using the following configuration options.
 #### responseObject
 
 When the User completes all the Flow in the Checkout, this will be the response.
-```json
+```javascript
 {  
    "transaction":{  
        "status":"success", // success or failure
@@ -123,7 +123,7 @@ When the User completes all the Flow in the Checkout, this will be the response.
 ```
 
 In Case of an error, this will be the response.
-```json
+```javascript
 {
   "error": {
     "type": "Server Error",
