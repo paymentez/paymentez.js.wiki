@@ -80,7 +80,9 @@ When your page loads, you should create a handler object using `paymentezCheckou
       order_amount: 1500,
       order_vat: 0,
       order_reference: '#234323411',
-      order_installments_type: 0 // optional: The installments type are only available for Equador. The valid values are: https://paymentez.github.io/api-doc/#installments-type
+      //order_installments_type: 2, // optional: The installments type are only available for Equador. The valid values are: https://paymentez.github.io/api-doc/#installments-type
+      //order_taxable_amount: 0, // optional: Only available for Datafast (Equador). The taxable amount, if it is zero, it is calculated on the total. Format: Decimal with two fraction digits.
+      //order_tax_percentage: 10 // optional: Only available for Datafast (Equador). The tax percentage to be applied to this order.
     });
   });
   
@@ -142,6 +144,9 @@ In Case of an error, this will be the response.
 | order_amount      | yes      | The amount that's shown to the user. Format: Decimal with two fraction digits.                      |
 | order_vat         | yes      | Sales tax amount, included in product cost. Format: Decimal with two fraction digits.               |
 | order_reference   | yes      | Merchant order reference. You will identify this purchase using this reference.                     |
+| order_installments_type   | no      | The installments type are only available for Equador. The valid values are: https://paymentez.github.io/api-doc/#installments-type                     |
+| order_taxable_amount   | no      | Only available for Datafast (Equador). The taxable amount, if it is zero, it is calculated on the total. Format: Decimal with two fraction digits.                     |
+| order_tax_percentage   | no      | Only available for Datafast (Equador). The tax percentage to be applied to this order.                     |
 
 
 ## HTTPS requirements
