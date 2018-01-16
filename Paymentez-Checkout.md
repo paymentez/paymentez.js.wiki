@@ -36,7 +36,7 @@ When your page loads, you should create a handler object using `paymentezCheckou
       client_app_code: 'PAYMENTEZ_CLIENT_APP_CODE', // Client Credentials Provied by Paymentez
       client_app_key: 'PAYMENTEZ_CLIENT_APP_KEY', // Client Credentials Provied by Paymentez
       locale: 'es', // User's preferred language (es, en, pt). English will be used by default.
-      env_mode: 'dev', // 'prod' for production environment OR 'dev' for testing environment
+      env_mode: 'stg', // `prod`, `stg`, `dev`, `local` to change environment. Default is `stg`
       onOpen: function() {
           console.log('modal open');
       },
@@ -103,7 +103,7 @@ Change how Checkout looks and behaves using the following configuration options.
 |-----------------|----------|----------------------------------------------------------------------------------------------------------|
 | client_app_code | yes      | Client Credentials Provied by Paymentez                                                                  |
 | client_app_key  | yes      | Client Credentials Provied by Paymentez                                                                  |
-| env_mode        | yes      | `prod` for production environment OR `dev` for testing environment                                       |
+| env_mode        | yes      | `prod`, `stg`, `dev`, `local` to change environment. Default is `stg`                                    |
 | locale          | no       | User's preferred language (`es`, `en`, `pt`). English will be used by default.                           |
 | onOpen          | no       | `function()` The callback to invoke when Checkout is opened                                              |
 | onClose         | no       | `function()` The callback to invoke when Checkout is closed                                              |
