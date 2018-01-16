@@ -26,7 +26,7 @@ When your page loads, you should create a handler object using `paymentezCheckou
 
 
 ```html
-<script src="https://cdn.paymentez.com/js/1.0.1/paymentez-checkout.min.js"></script>
+<script src="https://cdn.paymentez.com/checkout/1.0.1/paymentez-checkout.min.js"></script>
 
 <button class="js-paymentez-checkout">Purchase</button>
 
