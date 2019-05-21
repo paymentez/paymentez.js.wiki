@@ -58,26 +58,26 @@ When your page loads, you should create a handler object using `paymentezCheckou
             When the User completes all the Flow in the Checkout, this will be the response.
             response = {
                "transaction": {
-               "status": "success", // success, failure or pending
-               "payment_date": "2017-09-26T21:03:04",
-               "amount": 99.0,
-               "authorization_code": "148177",
-               "installments": 1,
-               "dev_reference": "referencia",
-               "message": "Operation Successful",
-               "carrier_code": "6",
-               "id": "CI-490", // transaction_id
-               "status_detail": 3 // for the status detail please refer to: https://paymentez.github.io/api-doc/#status-details
-           },
-           "card": {
-              "bin": "453254",
-              "status": "valid",
-              "token": "10135134879450157925",
-              "expiry_year": "2020",
-              "expiry_month": "9",
-              "transaction_reference": "CI-490",
-              "type": "vi",
-              "number": "8311"
+                  "status": "success", // success, failure or pending
+                  "payment_date": "2017-09-26T21:03:04",
+                  "amount": 99.0,
+                  "authorization_code": "148177",
+                  "installments": 1,
+                  "dev_reference": "referencia",
+                  "message": "Operation Successful",
+                  "carrier_code": "6",
+                  "id": "CI-490", // transaction_id
+                  "status_detail": 3 // for the status detail please refer to: https://paymentez.github.io/api-doc/#status-details
+               },
+               "card": {
+                  "bin": "453254",
+                  "status": "valid",
+                  "token": "",
+                  "expiry_year": "2020",
+                  "expiry_month": "9",
+                  "transaction_reference": "CI-490",
+                  "type": "vi",
+                  "number": "8311"
               }
            }
 
@@ -99,8 +99,8 @@ When your page loads, you should create a handler object using `paymentezCheckou
       order_vat: 0,
       order_reference: '#234323411',
       //order_installments_type: 2, // optional: For Colombia an Brazil if installments, installments_type should be 0, For Ecuador the valid values are: https://paymentez.github.io/api-doc/#installments-type
-      //order_taxable_amount: 0, // optional: Only available for Datafast (Equador). The taxable amount, if it is zero, it is calculated on the total. Format: Decimal with two fraction digits.
-      //order_tax_percentage: 10 // optional: Only available for Datafast (Equador). The tax percentage to be applied to this order.
+      //order_taxable_amount: 0, // optional: Only available for Ecuador. The taxable amount, if it is zero, it is calculated on the total. Format: Decimal with two fraction digits.
+      //order_tax_percentage: 10 // optional: Only available for Ecuador. The tax percentage to be applied to this order.
     });
   });
   
@@ -131,11 +131,28 @@ Change how Checkout looks and behaves using the following configuration options.
 
 When the User completes all the Flow in the Checkout, this will be the response.
 ```javascript
-{  
-   "transaction":{  
-       "status":"success", // success or failure
-        "id":"CB-81011", // transaction_id
-        "status_detail":3 // for the status detail please refer to: https://paymentez.github.io/api-doc/#status-details
+{
+   "transaction": {
+      "status": "success", // success, failure or pending
+      "payment_date": "2017-09-26T21:03:04",
+      "amount": 99.0,
+      "authorization_code": "148177",
+      "installments": 1,
+      "dev_reference": "referencia",
+      "message": "Operation Successful",
+      "carrier_code": "6",
+      "id": "CI-490", // transaction_id
+      "status_detail": 3 // for the status detail please refer to: https://paymentez.github.io/api-doc/#status-details
+   },
+   "card": {
+      "bin": "453254",
+      "status": "valid",
+      "token": "",
+      "expiry_year": "2020",
+      "expiry_month": "9",
+      "transaction_reference": "CI-490",
+      "type": "vi",
+      "number": "8311"
    }
 }
 ```
@@ -163,8 +180,8 @@ In Case of an error, this will be the response.
 | order_vat         | yes      | Sales tax amount, included in product cost. Format: Decimal with two fraction digits.               |
 | order_reference   | yes      | Merchant order reference. You will identify this purchase using this reference.                     |
 | order_installments_type   | no      | For Colombia an Brazil if installments, installments_type should be 0, For Ecuador the valid values are: https://paymentez.github.io/api-doc/#installments-type                     |
-| order_taxable_amount   | no      | Only available for Datafast (Equador). The taxable amount, if it is zero, it is calculated on the total. Format: Decimal with two fraction digits.                     |
-| order_tax_percentage   | no      | Only available for Datafast (Equador). The tax percentage to be applied to this order.                     |
+| order_taxable_amount   | no      | Only available for Ecuador. The taxable amount, if it is zero, it is calculated on the total. Format: Decimal with two fraction digits.                     |
+| order_tax_percentage   | no      | Only available for Ecuador. The tax percentage to be applied to this order.                     |
 
 
 ## HTTPS requirements
