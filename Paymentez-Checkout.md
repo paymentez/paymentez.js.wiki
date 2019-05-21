@@ -98,7 +98,7 @@ When your page loads, you should create a handler object using `paymentezCheckou
       order_amount: 1500,
       order_vat: 0,
       order_reference: '#234323411',
-      //order_installments_type: 2, // optional: For Colombia an Brazil if installments, installments_type should be 0, For Ecuador the valid values are: https://paymentez.github.io/api-doc/#installments-type
+      //order_installments_type: 2, // optional: For Colombia an Brazil to show installments should be 0, For Ecuador the valid values are: https://paymentez.github.io/api-doc/#payment-methods-cards-debit-with-token-installments-type
       //order_taxable_amount: 0, // optional: Only available for Ecuador. The taxable amount, if it is zero, it is calculated on the total. Format: Decimal with two fraction digits.
       //order_tax_percentage: 10 // optional: Only available for Ecuador. The tax percentage to be applied to this order.
     });
@@ -179,7 +179,7 @@ In Case of an error, this will be the response.
 | order_amount      | yes      | The amount that's shown to the user. Format: Decimal with two fraction digits.                      |
 | order_vat         | yes      | Sales tax amount, included in product cost. Format: Decimal with two fraction digits.               |
 | order_reference   | yes      | Merchant order reference. You will identify this purchase using this reference.                     |
-| order_installments_type   | no      | For Colombia an Brazil if installments, installments_type should be 0, For Ecuador the valid values are: https://paymentez.github.io/api-doc/#installments-type                     |
+| order_installments_type   | no      | For Colombia an Brazil to show installments should be 0, For Ecuador the valid values are: https://paymentez.github.io/api-doc/#payment-methods-cards-debit-with-token-installments-type                     |
 | order_taxable_amount   | no      | Only available for Ecuador. The taxable amount, if it is zero, it is calculated on the total. Format: Decimal with two fraction digits.                     |
 | order_tax_percentage   | no      | Only available for Ecuador. The tax percentage to be applied to this order.                     |
 
