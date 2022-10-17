@@ -19,8 +19,6 @@ You will need to include the SDK dependency `payment_sdk_stable.min.js` into you
 
 ## Usage
 
-For working examples of using Payment Gateway JS SDK, see the following [resources](https://github.com/paymentez/paymentez.js/tree/master/examples).
-
 ### Generate tokenization reference
 Our library allows to you implement the easiest way a form to tokenize cards with us. Our form is dynamic and response for each card, that's mean, you only implement this form for any card type that we support. 
 
