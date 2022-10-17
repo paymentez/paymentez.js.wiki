@@ -23,12 +23,15 @@ For working examples of using Payment Gateway JS SDK, see the following [resourc
 
 ### Generate tokenization reference
 Our library allows to you implement the easiest way a form to tokenize cards with us. Our form is dynamic and response for each card, that's mean, you only implement this form for any card type that we support. 
+
 You can implement following the next steps:
 1. Create an element to contain the dynamic form.
 2. Instance the [PaymentGateway](#PaymentGateway-class) with the required parameters.
 3. Generate the tokenization reference with the required data. [generate_tokenize](#generate-tokenize-function)
 4. Define the event to execute the [tokenize](#tokenize-function) action.
+
 You only need to create a container and declare when you need that it will be inserted with a dynamic form with all required validations to capture the sensitive data.
+
 ```html
 <!-- 1. Create an element to contain the dynamic form. -->
 <body>
