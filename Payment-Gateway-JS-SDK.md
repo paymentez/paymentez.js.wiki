@@ -110,7 +110,7 @@ You only need to create a container and declare when you need that it will be in
 
     // === Required callbacks ===
     // Executed when was called 'tokenize' function but the form was not completed.
-    let NotCompletedFormCallback = message => {
+    let notCompletedFormCallback = message => {
       document.getElementById('response').innerHTML = `Not completed form: ${message}, Please fill required data`;
       submitButton.innerText = submitInitialText;
       submitButton.removeAttribute('disabled');
@@ -151,7 +151,7 @@ You only need to create a container and declare when you need that it will be in
 
     // 3. Generate the tokenization form with the required data. [generate_tokenize](#generate_tokenize-function)
     // At this point it's when the form is rendered on page.
-    pg_sdk.generate_tokenize(get_tokenize_data(), '#tokenize_example', responseCallback, NotCompletedFormCallback);
+    pg_sdk.generate_tokenize(get_tokenize_data(), '#tokenize_example', responseCallback, notCompletedFormCallback);
 
     // 4. Define the event to execute the [tokenize](#tokenize-function) action.
     submitButton.addEventListener('click', event => {
@@ -170,7 +170,7 @@ You only need to create a container and declare when you need that it will be in
       submitButton.removeAttribute('disabled');
       retryButton.style.display = 'none';
       submitButton.style.display = 'block';
-      pg_sdk.generate_tokenize(get_tokenize_data(), '#tokenize_example', responseCallback, NotCompletedFormCallback);
+      pg_sdk.generate_tokenize(get_tokenize_data(), '#tokenize_example', responseCallback, notCompletedFormCallback);
     });
 
   })();
