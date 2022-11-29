@@ -39,8 +39,7 @@ When your page loads, you should create a handler object using `paymentCheckout.
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <script src="https://code.jquery.com/jquery-3.5.0.min.js"></script>
-  <!--<script src="https://cdn.paymentez.com/ccapi/sdk/payment_checkout_3.0.0.min.js"></script>-->
-  <script src="https://cdn.globalpay.com.co/ccapi/sdk/payment_checkout_3.0.0.min.js"></script>
+  <script src="https://cdn.paymentez.com/ccapi/sdk/payment_checkout_3.0.0.min.js"></script>
 </head>
 <body>
 <button class="js-payment-checkout">Pay with Card</button>
