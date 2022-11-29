@@ -136,7 +136,7 @@ In Case of an error, this will be the response.
 ### PaymentCheckout.open
 | Parameter                      | Required | Description                                                                                                                                                      |
 |--------------------------------|----------|------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| reference                | yes      | Reference transaction. This is the identifier return for paymentez to call init reference, you need a reference for call.                                                                                                                                                  |
+| reference                | yes      | Reference transaction. This is the identifier return for paymentez to call init reference, you need  [get reference](https://paymentez.github.io/api-doc/#payment-methods-cards-init-a-reference) for call.                                                                                                                                                  |
 
 
 ## HTTPS requirements
