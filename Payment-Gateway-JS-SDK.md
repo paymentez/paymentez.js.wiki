@@ -228,3 +228,4 @@ Execute this function to request the tokenize, this function validate by default
 | configuration.use_dropdowns             | Use dropdowns to set the card expiration date                               | String |          |
 | configuration.exclusive_types           | Define allowed card types                                                   | String |          |
 | configuration.invalid_card_type_message | Define a custom message to show for invalid card types                      | String |          |
+| configuration.require_billing_address.  | Use billing address                                                         | Boolean|          |
